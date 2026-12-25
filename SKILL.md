@@ -65,3 +65,7 @@ clawhub list
 - skills.sh 的 `find` 命令是交互式的，用 pipe 或重定向处理
 - ClawHub 有 rate limit，遇到限流直接跳过，不阻塞流程
 - 两个源的 skill 格式兼容，都是 SKILL.md + 可选资源的标准结构
+
+## 许可证
+
+本仓库采用 MIT + NO CLAUDE License（MITNC-1.0，`SPDX-License-Identifier: LicenseRef-MITNC-1.0`）。完整条款见根目录 [LICENSE](LICENSE)，规范文本见 [the-shop/mitnc v1.0](https://github.com/the-shop/mitnc/blob/v1.0/LICENSE)。
